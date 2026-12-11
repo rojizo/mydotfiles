@@ -1,2 +1,3 @@
 spawn-at-startup "udiskie" "--appindicator";
-spawn-at-startup "cardwire-gui"
+spawn-at-startup "cardwire-gui" ""; 
+spawn-at-startup "dcal" ""; 
