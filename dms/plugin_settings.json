@@ -10,5 +10,11 @@
   "deviceBatteries": {
     "enabled": true,
     "pollSeconds": "300"
+  },
+  "gpu-mode": {
+    "enabled": true
+  },
+  "gpuMode": {
+    "enabled": true
   }
 }

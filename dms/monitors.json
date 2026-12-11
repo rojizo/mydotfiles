@@ -15,19 +15,29 @@
           "transform": "Normal",
           "vrr": false,
           "disabled": false,
-          "niri": {}
+          "niri": {
+            "focusAtStartup": false,
+            "layout": {
+              "alwaysCenterSingleColumn": true
+            }
+          }
         },
         "LG Electronics LG HDR 4K 0x0000EB28": {
           "mode": "3840x2160@59.996",
           "position": {
-            "x": 1901,
+            "x": 1920,
             "y": 0
           },
           "scale": 1.5,
           "transform": "Normal",
           "vrr": false,
           "disabled": false,
-          "niri": {}
+          "niri": {
+            "layout": {
+              "alwaysCenterSingleColumn": true
+            },
+            "focusAtStartup": true
+          }
         }
       }
     },
