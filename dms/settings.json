@@ -21,7 +21,7 @@
       }
     }
   },
-  "matugenScheme": "scheme-rainbow",
+  "matugenScheme": "scheme-tonal-spot",
   "widgetBackgroundColor": "s",
   "clockFormat": "24h",
   "barElevationEnabled": false,
@@ -195,7 +195,8 @@
       "followInterfaceStyle": true,
       "widgetFollowInterfaceStyle": true,
       "island": false,
-      "dot": false
+      "dot": false,
+      "surfaceColor": "s"
     },
     {
       "id": "bar1774601451141",
@@ -221,7 +222,8 @@
       "rightWidgets": [
         {
           "id": "battery",
-          "enabled": true
+          "enabled": true,
+          "batteryDirection": "vertical"
         }
       ],
       "spacing": 5,
@@ -298,7 +300,7 @@
       "allowWithoutTrigger": true
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 22,
   "dockConfigs": [
     {
@@ -325,10 +327,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -378,8 +382,8 @@
   ],
   "springBounce": 1,
   "textRenderType": 0,
-  "matugenSourceMode": "value",
-  "matugenSpec": "2021",
+  "matugenSourceMode": "colorful",
+  "matugenSpec": "dms",
   "matugenSeedColor": "",
   "monoFontFamily": "Fira Code",
   "displayFontFamily": "DM Serif Display",
@@ -568,5 +572,13 @@
       "small": false
     }
   ],
-  "batteryChargeLimit": 70
+  "batteryChargeLimit": 70,
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "settingsWindowLayout": "hidden",
+  "floatingWindowTitleBars": true,
+  "controlCenterEditLayout": "docked",
+  "containerSaturation": 100,
+  "dankLauncherV2BorderColor": "primary",
+  "matugenSurfaceTint": "off"
 }
