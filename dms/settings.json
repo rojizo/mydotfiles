@@ -21,7 +21,7 @@
       }
     }
   },
-  "matugenScheme": "scheme-tonal-spot",
+  "matugenScheme": "scheme-expressive",
   "widgetBackgroundColor": "s",
   "clockFormat": "24h",
   "barElevationEnabled": false,
@@ -382,7 +382,7 @@
   ],
   "springBounce": 1,
   "textRenderType": 0,
-  "matugenSourceMode": "colorful",
+  "matugenSourceMode": "value",
   "matugenSpec": "dms",
   "matugenSeedColor": "",
   "monoFontFamily": "Fira Code",
@@ -397,7 +397,7 @@
   "displayProfileAutoSelect": true,
   "displaySnapToEdge": true,
   "displayShowDisconnected": true,
-  "hostSurfaceColor": "default",
+  "hostSurfaceColor": "sc",
   "cardSurfaceColor": "default",
   "chipSurfaceColor": "default",
   "chipSurfaceNestedColor": "default",
@@ -573,12 +573,16 @@
     }
   ],
   "batteryChargeLimit": 70,
-  "motionDuration": 0,
   "controlCenterColumns": 8,
-  "settingsWindowLayout": "hidden",
   "floatingWindowTitleBars": true,
-  "controlCenterEditLayout": "docked",
   "containerSaturation": 100,
   "dankLauncherV2BorderColor": "primary",
+  "motionDuration": 0,
+  "interfaceStyle": "expressive",
+  "controlCenterEditLayout": "docked",
+  "screenCornersEnabled": true,
+  "settingsWindowLayout": "hidden",
+  "floatingWindowSyncGlobal": true,
+  "compositorAnimationPreset": "dms",
   "matugenSurfaceTint": "off"
 }
