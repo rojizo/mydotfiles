@@ -82,7 +82,7 @@
   "matugenTemplateEmacs": false,
   "matugenTemplateZed": false,
   "osdMediaPlaybackEnabled": true,
-  "osdBrightnessEnabled": false,
+  "osdBrightnessEnabled": true,
   "osdPowerProfileEnabled": true,
   "updaterAllowAUR": false,
   "displayNameMode": "model",
